@@ -13,8 +13,7 @@ on:
         type: choice
         required: true
         options:
-          - hmpps-digital-prison-reporting-mi-ui
-          - hmpps-dpr-tools-ui
+          # - Add Repos
 
       tag:
         description: 'App release tag (vX.Y.Z) — find it on the project Tags page, not Lib-v* tags'
